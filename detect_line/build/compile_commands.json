@@ -1,0 +1,8 @@
+[
+{
+  "directory": "/home/tanvietvo/Desktop/detect_line/build",
+  "command": "/usr/bin/g++  -isystem /home/tanvietvo/Desktop/opencv-host-install/include/opencv4 -g -o CMakeFiles/detect_line.dir/main.cpp.o -c /home/tanvietvo/Desktop/detect_line/main.cpp",
+  "file": "/home/tanvietvo/Desktop/detect_line/main.cpp",
+  "output": "CMakeFiles/detect_line.dir/main.cpp.o"
+}
+]

@@ -1,0 +1,6 @@
+{
+    "files.associations": {
+        "ostream": "cpp"
+    },
+    "idf.pythonInstallPath": "/usr/bin/python3"
+}

@@ -1,0 +1,3 @@
+/home/tanvietvo/Desktop/detect_line/build/CMakeFiles/detect_line.dir
+/home/tanvietvo/Desktop/detect_line/build/CMakeFiles/edit_cache.dir
+/home/tanvietvo/Desktop/detect_line/build/CMakeFiles/rebuild_cache.dir
